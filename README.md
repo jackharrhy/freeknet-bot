@@ -1,7 +1,6 @@
 # freeknet-bot
 
-A pile of toys for [freeknet.duckdns.org](http://freeknet.duckdns.org:3000/) — a
-tiny browser MMO where everyone draws their own avatar and walks around.
+A pile of toys for [freeknet.duckdns.org](http://freeknet.duckdns.org:3000/)
 
 This repo is a pnpm monorepo with three packages:
 
