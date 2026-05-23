@@ -1,0 +1,17 @@
+{
+  "name": "@freeknet/bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/menu.ts",
+    "run-variant": "bun run src/bot.ts",
+    "preview": "bun run src/preview.ts",
+    "spy": "bun run src/spy.ts",
+    "build:bad-apple": "bun run scripts/build-bad-apple.ts",
+    "build:person": "bun run scripts/make-person-placeholder.ts",
+    "build:spinner": "bun run scripts/make-spinner-placeholder.ts"
+  },
+  "dependencies": {
+    "@freeknet/png": "workspace:*"
+  }
+}

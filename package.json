@@ -1,0 +1,15 @@
+{
+  "name": "freeknet-bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "pnpm --filter @freeknet/bot start",
+    "preview": "pnpm --filter @freeknet/bot preview",
+    "spy": "pnpm --filter @freeknet/bot spy",
+    "bookmarklet": "pnpm --filter @freeknet/client-mod build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.5.0"
+  }
+}
